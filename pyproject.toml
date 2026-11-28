@@ -12,7 +12,11 @@ extend-exclude = [
 ]
 
 [tool.ruff.lint]
-# Default rule set (E, F, W). Ignore line-length so we don't force a refactor.
+# Pins ruff's pre-0.17 default rule set. CI installs the latest ruff, and 0.17
+# widened the defaults (BLE, UP, S, ...), which turned a tool release into 75 new
+# lint failures. Adopt new rule families deliberately, in their own change.
+select = ["E4", "E7", "E9", "F"]
+# Ignore line-length so we don't force a refactor.
 ignore = ["E501"]
 
 [tool.ruff.format]
