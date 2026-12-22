@@ -1,5 +1,5 @@
 fastapi>=0.168.2
-uvicorn>=0.55.0
+uvicorn>=0.58.0
 docker>=7.0.0
 httpx>=0.29.0
 aiosqlite>=0.20.0
